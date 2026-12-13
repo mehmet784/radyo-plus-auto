@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer cyan radio wave -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,44 A28,28 0 0,1 79,44"
+        android:strokeColor="#4CC9F0"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Inner coral radio wave -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,48 A19,19 0 0,1 71,48"
+        android:strokeColor="#FF5E57"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Sleek radio/cabin body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,52 L76,52 A6,6 0 0,1 82,58 L82,74 A6,6 0 0,1 76,80 L32,80 A6,6 0 0,1 26,74 L26,58 A6,6 0 0,1 32,52 Z" />
+
+    <!-- Speaker / dial circle on left -->
+    <path
+        android:fillColor="#FF5E57"
+        android:pathData="M42,66 m-7.5,0 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,66 m-2.6,0 a2.6,2.6 0 1,0 5.2,0 a2.6,2.6 0 1,0 -5.2,0" />
+
+    <!-- Frequency bars on right -->
+    <path
+        android:fillColor="#161B24"
+        android:pathData="M56,60 L72,60 A2,2 0 0,1 74,62 L74,62 A2,2 0 0,1 72,64 L56,64 A2,2 0 0,1 54,62 L54,62 A2,2 0 0,1 56,60 Z" />
+    <path
+        android:fillColor="#4CC9F0"
+        android:pathData="M56,68 L67,68 A2,2 0 0,1 69,70 L69,70 A2,2 0 0,1 67,72 L56,72 A2,2 0 0,1 54,70 L54,70 A2,2 0 0,1 56,68 Z" />
+</vector>
