@@ -27,11 +27,11 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-        // GitHub Raw URL for OTA station updates (set after pushing repo to GitHub)
+        // GitHub Raw URL for OTA station updates
         buildConfigField(
             "String",
             "REMOTE_CATALOG_URL",
-            "\"\"",
+            "\"https://raw.githubusercontent.com/mehmet784/radyo-plus-auto/main/data/stations.json\"",
         )
     }
 
