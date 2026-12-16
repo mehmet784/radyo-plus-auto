@@ -54,7 +54,7 @@ data class RadioUiState(
     val icyTitle: String = "",
     val playerError: String? = null,
     val sleepMinutesRemaining: Int? = null,
-    val isDarkTheme: Boolean = true,
+    val isDarkTheme: Boolean = false,
     val isScanning: Boolean = false,
     val stationSort: StationSort = StationSort.POPULAR,
 )
@@ -73,7 +73,7 @@ class RadioViewModel(application: Application) : AndroidViewModel(application) {
     private val playerError = MutableStateFlow<String?>(null)
     private val prefs = application.getSharedPreferences("radyokabin_prefs", android.content.Context.MODE_PRIVATE)
     private val sleepMinutesRemaining = MutableStateFlow<Int?>(null)
-    private val isDarkTheme = MutableStateFlow(prefs.getBoolean("dark_theme", true))
+    private val isDarkTheme = MutableStateFlow(prefs.getBoolean("dark_theme", false))
     private val isScanning = MutableStateFlow(false)
     private val stationSort = MutableStateFlow(StationSort.POPULAR)
 

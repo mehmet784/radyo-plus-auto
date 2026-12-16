@@ -31,6 +31,7 @@ import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.Explore
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.material.icons.filled.GraphicEq
 import androidx.compose.material.icons.filled.History
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.LocationCity
@@ -350,6 +351,32 @@ fun RadyoYolScreen(
                     showFullPlayer = false
                     feedbackInitialReportMode = true
                     showFeedbackDialog = true
+                },
+                onFindSong = {
+                    val song = state.icyTitle.trim()
+                    if (song.isNotEmpty()) {
+                        val query = Uri.encode(song)
+                        val ytIntent = Intent(
+                            Intent.ACTION_VIEW,
+                            Uri.parse("https://www.youtube.com/results?search_query=$query"),
+                        )
+                        val ok = runCatching { context.startActivity(ytIntent) }.isSuccess
+                        if (!ok) {
+                            Toast.makeText(context, "Arama açılamadı.", Toast.LENGTH_SHORT).show()
+                        }
+                    } else {
+                        val shazamIntent = Intent("com.shazam.android.intent.actions.START_TAGGING")
+                        val googleMusicIntent = Intent("com.google.android.googlequicksearchbox.MUSIC_SEARCH")
+                        val launched = runCatching { context.startActivity(shazamIntent) }.isSuccess ||
+                            runCatching { context.startActivity(googleMusicIntent) }.isSuccess
+                        if (!launched) {
+                            Toast.makeText(
+                                context,
+                                "Sesle tanıma için Google uygulaması veya Shazam kurulu olmalıdır.",
+                                Toast.LENGTH_LONG,
+                            ).show()
+                        }
+                    }
                 },
             )
         }
@@ -728,6 +755,7 @@ private fun FullPlayerSheet(
     onToggleFavorite: () -> Unit,
     onOpenSleepTimer: () -> Unit,
     onReportBroken: () -> Unit,
+    onFindSong: () -> Unit,
 ) {
     Column(
         modifier = Modifier
@@ -803,14 +831,28 @@ private fun FullPlayerSheet(
             }
         }
         Spacer(Modifier.height(12.dp))
-        TextButton(onClick = onReportBroken) {
-            Icon(
-                imageVector = Icons.Default.ReportProblem,
-                contentDescription = null,
-                modifier = Modifier.size(16.dp),
-            )
-            Spacer(Modifier.width(6.dp))
-            Text("Bozuk Yayın Bildir")
+        Row(
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            TextButton(onClick = onFindSong) {
+                Icon(
+                    imageVector = Icons.Default.GraphicEq,
+                    contentDescription = null,
+                    modifier = Modifier.size(16.dp),
+                )
+                Spacer(Modifier.width(6.dp))
+                Text(if (icyTitle.isNotBlank()) "Şarkıyı YouTube'da Aç" else "Şarkıyı Bul")
+            }
+            TextButton(onClick = onReportBroken) {
+                Icon(
+                    imageVector = Icons.Default.ReportProblem,
+                    contentDescription = null,
+                    modifier = Modifier.size(16.dp),
+                )
+                Spacer(Modifier.width(6.dp))
+                Text("Bozuk Yayın Bildir")
+            }
         }
         Spacer(Modifier.height(16.dp))
     }
