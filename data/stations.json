@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-16T16:04:39.627666+00:00",
+  "version": 3,
+  "updatedAt": "2026-12-16T16:11:49.495939+00:00",
   "categories": [
     {
       "id": "pop",
@@ -48,6 +48,28 @@
     }
   ],
   "stations": [
+    {
+      "id": "tr-polis-radyosu",
+      "name": "Türkiye Polis Radyosu",
+      "streamUrl": "https://m.egm.gov.tr:8093/;",
+      "logoUrl": "",
+      "category": "pop",
+      "city": "Ulusal",
+      "bitrate": 128,
+      "codec": "AAC",
+      "votes": 5000
+    },
+    {
+      "id": "tr-polis-radyosu-tsm",
+      "name": "Polis Radyosu TSM",
+      "streamUrl": "https://m.egm.gov.tr:8095/;",
+      "logoUrl": "",
+      "category": "nostalji",
+      "city": "Ulusal",
+      "bitrate": 128,
+      "codec": "AAC",
+      "votes": 3000
+    },
     {
       "id": "960969eb-0601-11e8-ae97-52543be04c81",
       "name": "Virgin Radio Türkiye",
