@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-13T19:22:59.467583+00:00",
+  "version": 2,
+  "updatedAt": "2026-12-16T16:04:39.627666+00:00",
   "categories": [
     {
       "id": "pop",
@@ -62,7 +62,7 @@
     {
       "id": "df369586-40fc-11e9-aa55-52543be04c81",
       "name": "Radyo 7",
-      "streamUrl": "http://46.20.3.250/;stream",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO.mp3",
       "logoUrl": "https://cdn.kanal7.com/radyo7//application/assets/home/common/images/apple-touch-icon-114x114.png",
       "category": "karma",
       "city": "Ulusal",
@@ -117,7 +117,7 @@
     {
       "id": "960c341d-0601-11e8-ae97-52543be04c81",
       "name": "NTV Radyo",
-      "streamUrl": "http://46.20.3.207/listen.pls",
+      "streamUrl": "http://46.20.3.207/;",
       "logoUrl": "http://www.ntvradyo.com.tr/favicon.ico",
       "category": "haber_spor",
       "city": "Ulusal",
@@ -225,17 +225,6 @@
       "votes": 3942
     },
     {
-      "id": "8b4be047-aeac-4ccf-8eb5-35bc2f9740df",
-      "name": "Turku Radyo",
-      "streamUrl": "http://aidiyet.esb.org.tr/landpage?ms=http://radyo.turkuradyo.net:4591/turkuradyo",
-      "logoUrl": "",
-      "category": "turku",
-      "city": "Ulusal",
-      "bitrate": 64,
-      "codec": "MP3",
-      "votes": 3854
-    },
-    {
       "id": "63410135-4ae6-11e8-9b06-52543be04c81",
       "name": "RS FM",
       "streamUrl": "https://icecast-rian.cdnvideo.ru/voicestm",
@@ -326,7 +315,7 @@
     {
       "id": "f17523b9-2e77-46f3-8851-cdd842ca5b8f",
       "name": "Metro fm turkey",
-      "streamUrl": "https://20103.live.streamtheworld.com/METRO_FM_SC",
+      "streamUrl": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM.mp3",
       "logoUrl": "",
       "category": "karma",
       "city": "Ulusal",
@@ -2493,7 +2482,7 @@
     {
       "id": "1021arabeskinmerkezifm",
       "name": "102.1 Arabeskin Merkezi Fm",
-      "streamUrl": "https://canli.arabeskinmerkezi.com:9180/listen.pls",
+      "streamUrl": "https://canli.arabeskinmerkezi.com:9180/;",
       "logoUrl": "",
       "category": "arabesk",
       "city": "Ulusal",
@@ -3395,7 +3384,7 @@
     {
       "id": "dostradyo1030",
       "name": "Dost Radyo 103.0",
-      "streamUrl": "http://yayin1.yayindakiler.com:3156/listen.pls",
+      "streamUrl": "http://yayin1.yayindakiler.com:3156/;",
       "logoUrl": "https://cdn-radiotime-logos.tunein.com/s136492g.png",
       "category": "karma",
       "city": "Ulusal",
@@ -3406,7 +3395,7 @@
     {
       "id": "doan211030",
       "name": "Doğan21 103.0",
-      "streamUrl": "http://yayin1.yayindakiler.com:3024/listen.pls",
+      "streamUrl": "http://yayin1.yayindakiler.com:3024/;",
       "logoUrl": "https://www.radio.net/300/dogan21.png?version=37ab35b48ef85ac0ea69e5b81b64b2a7",
       "category": "pop",
       "city": "Ulusal",
@@ -4154,7 +4143,7 @@
     {
       "id": "maxfm958",
       "name": "Max FM 95.8",
-      "streamUrl": "http://live.radyotvonline.com:8090/listen.pls",
+      "streamUrl": "http://live.radyotvonline.com:8090/;",
       "logoUrl": "http://www.maxfm.com.tr/static/images/logo.png",
       "category": "rock",
       "city": "Ulusal",
@@ -4605,7 +4594,7 @@
     {
       "id": "powerturk",
       "name": "Power Turk",
-      "streamUrl": "http://listen.powerapp.com.tr/powerturk/mpeg/icecast.audio?/listen.pls",
+      "streamUrl": "http://listen.powerapp.com.tr/powerturk/mpeg/icecast.audio?/;",
       "logoUrl": "https://cdn.powergroup.com.tr/image/100x100/powerapp/channels/v2/inverse/logo_34.png?v=1",
       "category": "pop",
       "city": "Ulusal",
@@ -4935,7 +4924,7 @@
     {
       "id": "radyoankarahavalari",
       "name": "Radyo Ankara Havalari",
-      "streamUrl": "http://37.247.98.8/stream/30/listen.pls",
+      "streamUrl": "http://37.247.98.8/stream/30/;",
       "logoUrl": "https://lh3.googleusercontent.com/proxy/nvs2k6HksP1ZcPEhxDHTTG0mkC8CU69rt5whKzNj32YbtFfdt24MKs4HlTuR-cZ1JZeFv7TtmdAZfROkN9YFmG1ckDTs8CEFbzsgYhv10LELBJ_UL-Sb5X2EkQ",
       "category": "haber_spor",
       "city": "Ankara",
@@ -5012,7 +5001,7 @@
     {
       "id": "radyocan934",
       "name": "Radyo Can 93.4",
-      "streamUrl": "http://yayin1.yayindakiler.com:3124/listen.pls",
+      "streamUrl": "http://yayin1.yayindakiler.com:3124/;",
       "logoUrl": "https://d371i8ihhgym7w.cloudfront.net/107864282.png",
       "category": "haber_spor",
       "city": "Ulusal",
@@ -5397,7 +5386,7 @@
     {
       "id": "radyoodtu1031",
       "name": "Radyo ODTU 103.1",
-      "streamUrl": "https://stream3.radyoodtu.com.tr/listen.pls",
+      "streamUrl": "https://stream3.radyoodtu.com.tr/;",
       "logoUrl": "http://www.radyoodtu.com.tr/images/header_logo.png",
       "category": "karma",
       "city": "Ulusal",
@@ -5562,7 +5551,7 @@
     {
       "id": "radyoslowtime912",
       "name": "Radyo Slow Time 91.2",
-      "streamUrl": "http://46.20.7.103:8040/listen.pls",
+      "streamUrl": "http://46.20.7.103:8040/;",
       "logoUrl": "https://cdn-radiotime-logos.tunein.com/s107498g.png",
       "category": "pop",
       "city": "Ulusal",
@@ -5617,7 +5606,7 @@
     {
       "id": "radyoturkulerleturkiye",
       "name": "Radyo Turkulerle Turkiye",
-      "streamUrl": "http://37.247.98.8/stream/22/listen.pls",
+      "streamUrl": "http://37.247.98.8/stream/22/;",
       "logoUrl": "https://www.canliradyodinle.fm/wp-content/uploads/turkulerle-turkiye-dinle.jpg",
       "category": "turku",
       "city": "Ulusal",
@@ -6013,7 +6002,7 @@
     {
       "id": "supershowradyo973",
       "name": "Super Show Radyo 97.3",
-      "streamUrl": "http://yayin.netyayin.net:6065/listen.pls",
+      "streamUrl": "http://yayin.netyayin.net:6065/;",
       "logoUrl": "https://cdn-radiotime-logos.tunein.com/s110604g.png",
       "category": "pop",
       "city": "Ulusal",
@@ -6508,7 +6497,7 @@
     {
       "id": "d220e7fc-cfc3-48c0-895a-ec109709936d",
       "name": "Lig Radyo",
-      "streamUrl": "https://turkmedya.radyotvonline.com/turkmedya/ligradyo.stream/playlist.m3u8",
+      "streamUrl": "https://ligradyo.radyotvonline.net/ligradyo",
       "logoUrl": "https://www.ligradyo.com.tr/assets/img/ligradyo-apple-touch-icon.png",
       "category": "haber_spor",
       "city": "Ulusal",
@@ -6750,7 +6739,7 @@
     {
       "id": "3acd808a-e801-43bb-bdb3-16a8f4761f0d",
       "name": "meteorolojinin sesi",
-      "streamUrl": "http://radyomgm.canliyayinda.com/;stream.mp3",
+      "streamUrl": "http://radyo.yayin.com.tr:6227/stream",
       "logoUrl": "",
       "category": "haber_spor",
       "city": "Ulusal",
@@ -7186,17 +7175,6 @@
       "bitrate": 128,
       "codec": "MP3",
       "votes": 109
-    },
-    {
-      "id": "963c3c6f-0601-11e8-ae97-52543be04c81",
-      "name": "AFN 360 Incirlik",
-      "streamUrl": "http://25703.live.streamtheworld.com/AFNE_ICK_SC",
-      "logoUrl": "",
-      "category": "karma",
-      "city": "Ulusal",
-      "bitrate": 96,
-      "codec": "MP3",
-      "votes": 106
     },
     {
       "id": "d5fb7ff2-4b30-4f0f-a66f-c44a480337ec",
@@ -7801,17 +7779,6 @@
       "city": "İstanbul",
       "bitrate": 128,
       "codec": "AAC",
-      "votes": 54
-    },
-    {
-      "id": "b4a6aa42-e050-4210-8076-eaa2eef3d86c",
-      "name": "Keepitsucuk",
-      "streamUrl": "http://aidiyet.esb.org.tr/landpage?ms=http://stream.laut.fm/keepitsucuk",
-      "logoUrl": "https://assets.laut.fm/789479ee9c5b979c5dde70e2883bb4ff?t=_120x120",
-      "category": "rock",
-      "city": "Ulusal",
-      "bitrate": 128,
-      "codec": "MP3",
       "votes": 54
     },
     {
@@ -9324,7 +9291,7 @@
     {
       "id": "306a62ba-58c5-4eec-bc21-d5a8718ac458",
       "name": "(93.0) IGDIR FM",
-      "streamUrl": "https://yayin.yayindakiler.com:4158/;",
+      "streamUrl": "http://yayin.yayindakiler.com:4158/;",
       "logoUrl": "https://www.radyodinle.one/img/205x205/igdir-fm.jpg",
       "category": "haber_spor",
       "city": "Iğdır",
@@ -12237,17 +12204,6 @@
       "votes": 0
     },
     {
-      "id": "02fd3139-34c3-4c4a-8eb9-37cd5f8e50e1",
-      "name": "Ariane Web Radio",
-      "streamUrl": "https://arianeradio.com/listen/guy-de-lussigny/radio.mp3",
-      "logoUrl": "https://www.de-lussigny.com/wp-content/uploads/2026/09/radio-guy-de-lussigny-v1.jpg",
-      "category": "rock",
-      "city": "Ulusal",
-      "bitrate": 192,
-      "codec": "MP3",
-      "votes": 0
-    },
-    {
       "id": "498a2b86-2fb9-4751-ae49-dd02903ed201",
       "name": "Bil Web Radyo",
       "streamUrl": "https://radyohost.ugnhosting.com/8014/stream",
@@ -12311,17 +12267,6 @@
       "city": "Ulusal",
       "bitrate": 64,
       "codec": "AAC",
-      "votes": 0
-    },
-    {
-      "id": "c569123a-9ae0-40ac-bdbe-10d8f0958a86",
-      "name": "DADA RADYO",
-      "streamUrl": "http://aidiyet.esb.org.tr/landpage?ms=http://stream.laut.fm/dadaradio",
-      "logoUrl": "",
-      "category": "karma",
-      "city": "Ulusal",
-      "bitrate": 128,
-      "codec": "MP3",
       "votes": 0
     },
     {
